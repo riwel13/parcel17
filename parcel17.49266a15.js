@@ -1,0 +1,2 @@
+let e=document.querySelector(".all-photos"),t=document.querySelector(".more-photos"),a=0;async function o(){let e=await fetch(`https://pixabay.com/api/?key=38856318-f5f33f554c3f8142940e8ba83&q=sunflower&image_type=photo&per_page=4&page=${a}`);return(await e.json()).hits}async function n(){console.log(await o());let t=(await o()).map(e=>`<img src="${e.largeImageURL}" alt="${e.name}">`).join("");e.insertAdjacentHTML("beforeend",t)}t.addEventListener("click",e=>{a+=1,n()});
+//# sourceMappingURL=parcel17.49266a15.js.map
